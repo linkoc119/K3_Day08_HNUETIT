@@ -1,0 +1,138 @@
+2026-08-04 13:33:00,803 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 20.8ms
+2026-08-04 13:33:00,803 [INFO] Query: "tuition fee payment methods" | tokens=['tuition', 'fee', 'payment', 'methods'] | bm25_query=0.38ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 13:33:00,804 [INFO] Query: "học phí phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.41ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 13:33:00,804 [INFO] Query: "RMIT" | tokens=['rmit'] | bm25_query=0.09ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 13:33:00,805 [INFO] Query: "học bổng" | tokens=['học', 'bổng'] | bm25_query=0.14ms | results=5 (top_k=5, role=None, category=legal)
+2026-08-04 13:33:00,805 [INFO] Query: "đóng tiền học kỳ này thế nào" | tokens=['đóng', 'tiền', 'học', 'kỳ', 'thế', 'nào'] | bm25_query=0.34ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 13:33:52,877 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 70.0ms
+2026-08-04 13:33:52,878 [INFO] Query: "tuition fee" | tokens=['tuition', 'fee'] | bm25_query=0.32ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 13:33:52,880 [INFO] Query: "scholarship eligibility" | tokens=['scholarship', 'eligibility'] | bm25_query=0.20ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 13:33:52,881 [INFO] Query: "library study room" | tokens=['library', 'study', 'room'] | bm25_query=0.31ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 13:33:52,883 [INFO] Query: "tuition fee payment policy" | tokens=['tuition', 'fee', 'payment', 'policy'] | bm25_query=0.32ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 13:34:25,488 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 21.1ms
+2026-08-04 13:34:25,489 [WARNING] ⚠ Query "là và của" không còn token nào sau khi lọc stopword — trả về [].
+2026-08-04 13:42:58,633 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.1ms
+2026-08-04 13:42:58,634 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.48ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 14:32:27,805 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 75.1ms
+2026-08-04 14:32:27,806 [INFO] Query: "tuition fee" | tokens=['tuition', 'fee'] | bm25_query=0.37ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 14:32:27,808 [INFO] Query: "scholarship eligibility" | tokens=['scholarship', 'eligibility'] | bm25_query=0.22ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 14:32:27,809 [INFO] Query: "library study room" | tokens=['library', 'study', 'room'] | bm25_query=0.34ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 14:32:27,811 [INFO] Query: "tuition fee payment policy" | tokens=['tuition', 'fee', 'payment', 'policy'] | bm25_query=0.38ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 14:33:30,129 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.3ms
+2026-08-04 14:33:30,130 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.51ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 14:33:39,258 [INFO] Query: "công thức nấu phở" | tokens=['công', 'thức', 'nấu', 'phở'] | bm25_query=0.45ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 14:34:45,779 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.2ms
+2026-08-04 14:34:45,780 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.49ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 14:35:05,597 [INFO] Query: "công thức nấu phở" | tokens=['công', 'thức', 'nấu', 'phở'] | bm25_query=0.45ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 14:35:36,983 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.0ms
+2026-08-04 14:35:36,984 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.44ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 14:36:16,211 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.5ms
+2026-08-04 14:36:16,212 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.63ms | results=50 (top_k=50, role=None, category=None)
+2026-08-04 14:36:16,239 [INFO] Query: "học phí và học bổng" | tokens=['học', 'phí', 'học', 'bổng'] | bm25_query=0.44ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 14:36:16,268 [INFO] Query: "chi phí sinh viên tại RMIT" | tokens=['chi', 'phí', 'sinh', 'viên', 'tại', 'rmit'] | bm25_query=0.69ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 14:36:47,104 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.9ms
+2026-08-04 14:36:47,105 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.55ms | results=50 (top_k=50, role=None, category=None)
+2026-08-04 14:38:08,166 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.4ms
+2026-08-04 14:38:08,167 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.50ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 14:38:25,791 [INFO] Query: "công thức nấu phở" | tokens=['công', 'thức', 'nấu', 'phở'] | bm25_query=0.46ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 14:38:25,827 [INFO] Query: "học phí và phương thức thanh toán" | tokens=['học', 'phí', 'phương', 'thức', 'thanh', 'toán'] | bm25_query=0.62ms | results=50 (top_k=50, role=None, category=None)
+2026-08-04 14:38:50,766 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 76.5ms
+2026-08-04 14:38:50,766 [INFO] Query: "tuition fee" | tokens=['tuition', 'fee'] | bm25_query=0.32ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 14:38:50,768 [INFO] Query: "scholarship eligibility" | tokens=['scholarship', 'eligibility'] | bm25_query=0.28ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 14:38:50,770 [INFO] Query: "library study room" | tokens=['library', 'study', 'room'] | bm25_query=0.38ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 14:38:50,771 [INFO] Query: "tuition fee payment policy" | tokens=['tuition', 'fee', 'payment', 'policy'] | bm25_query=0.42ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:13:28,836 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 20.2ms
+2026-08-04 15:13:28,837 [INFO] Query: "tuition fee" | tokens=['tuition', 'fee'] | bm25_query=0.54ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:13:28,839 [INFO] Query: "scholarship eligibility" | tokens=['scholarship', 'eligibility'] | bm25_query=0.36ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:13:28,842 [INFO] Query: "library study room" | tokens=['library', 'study', 'room'] | bm25_query=0.44ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 15:13:28,844 [INFO] Query: "tuition fee payment policy" | tokens=['tuition', 'fee', 'payment', 'policy'] | bm25_query=0.57ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:20:17,857 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 21.0ms
+2026-08-04 15:20:17,859 [INFO] Query: "How do I book a library study room?" | tokens=['how', 'do', 'book', 'library', 'study', 'room'] | bm25_query=1.31ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:28,936 [INFO] Query: "What scholarships are available for international students?" | tokens=['what', 'scholarships', 'available', 'international', 'students'] | bm25_query=5.96ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:28,965 [INFO] Query: "xyzabc123nonsense" | tokens=['xyzabc123nonsense'] | bm25_query=0.22ms | results=0 (top_k=12, role=None, category=None)
+2026-08-04 15:20:30,429 [INFO] Query: "xyzabc123nonsense" | tokens=['xyzabc123nonsense'] | bm25_query=0.21ms | results=0 (top_k=5, role=None, category=None)
+2026-08-04 15:20:30,456 [INFO] Query: "học phí một học kỳ" | tokens=['học', 'phí', 'học', 'kỳ'] | bm25_query=0.46ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:20:30,462 [INFO] Query: "học phí một học kỳ" | tokens=['học', 'phí', 'học', 'kỳ'] | bm25_query=1.80ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:30,490 [INFO] Query: "học phí một học kỳ" | tokens=['học', 'phí', 'học', 'kỳ'] | bm25_query=5.42ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:30,539 [INFO] Query: "điều kiện xét học bổng" | tokens=['điều', 'kiện', 'xét', 'học', 'bổng'] | bm25_query=0.55ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:20:30,545 [INFO] Query: "điều kiện xét học bổng" | tokens=['điều', 'kiện', 'xét', 'học', 'bổng'] | bm25_query=2.09ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:30,573 [INFO] Query: "điều kiện xét học bổng" | tokens=['điều', 'kiện', 'xét', 'học', 'bổng'] | bm25_query=1.93ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:30,628 [INFO] Query: "đặt phòng học thư viện" | tokens=['đặt', 'phòng', 'học', 'thư', 'viện'] | bm25_query=0.56ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:20:30,634 [INFO] Query: "đặt phòng học thư viện" | tokens=['đặt', 'phòng', 'học', 'thư', 'viện'] | bm25_query=1.96ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:30,666 [INFO] Query: "đặt phòng học thư viện" | tokens=['đặt', 'phòng', 'học', 'thư', 'viện'] | bm25_query=5.14ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:20:30,697 [INFO] Query: "quy trình xét duyệt" | tokens=['quy', 'trình', 'xét', 'duyệt'] | bm25_query=4.91ms | results=12 (top_k=12, role=seller, category=None)
+2026-08-04 15:24:25,371 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 21.4ms
+2026-08-04 15:24:25,372 [INFO] Query: "test query" | tokens=['test', 'query'] | bm25_query=0.27ms | results=1 (top_k=3, role=None, category=None)
+2026-08-04 15:24:41,329 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 21.2ms
+2026-08-04 15:24:41,330 [INFO] Query: "test query" | tokens=['test', 'query'] | bm25_query=0.28ms | results=1 (top_k=3, role=None, category=None)
+2026-08-04 15:24:58,844 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 20.5ms
+2026-08-04 15:24:58,844 [INFO] Query: "test query" | tokens=['test', 'query'] | bm25_query=0.27ms | results=1 (top_k=3, role=None, category=None)
+2026-08-04 15:25:35,758 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 20.9ms
+2026-08-04 15:25:35,759 [INFO] Query: "tuition fee" | tokens=['tuition', 'fee'] | bm25_query=0.40ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:25:35,760 [INFO] Query: "scholarship eligibility" | tokens=['scholarship', 'eligibility'] | bm25_query=0.19ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:25:35,762 [INFO] Query: "library study room" | tokens=['library', 'study', 'room'] | bm25_query=0.23ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 15:25:35,763 [INFO] Query: "tuition fee payment policy" | tokens=['tuition', 'fee', 'payment', 'policy'] | bm25_query=0.29ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:26:22,377 [INFO] Query: "xyzabc123nonsense" | tokens=['xyzabc123nonsense'] | bm25_query=0.24ms | results=0 (top_k=12, role=None, category=None)
+2026-08-04 15:26:24,007 [INFO] Query: "test" | tokens=['test'] | bm25_query=0.25ms | results=1 (top_k=8, role=None, category=None)
+2026-08-04 15:26:25,762 [INFO] Query: "university tuition policy" | tokens=['university', 'tuition', 'policy'] | bm25_query=0.55ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:25,787 [INFO] Query: "tuition fee payment" | tokens=['tuition', 'fee', 'payment'] | bm25_query=0.49ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:42,362 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 21.4ms
+2026-08-04 15:26:42,363 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | tokens=['what', 'tuition', 'fee', 'rmit', 'vietnam'] | bm25_query=1.04ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:53,590 [INFO] Query: "How do I book a library study room?" | tokens=['how', 'do', 'book', 'library', 'study', 'room'] | bm25_query=1.36ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:53,620 [INFO] Query: "What scholarships are available for international students?" | tokens=['what', 'scholarships', 'available', 'international', 'students'] | bm25_query=0.85ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:53,650 [INFO] Query: "xyzabc123nonsense" | tokens=['xyzabc123nonsense'] | bm25_query=0.22ms | results=0 (top_k=12, role=None, category=None)
+2026-08-04 15:26:55,565 [INFO] Query: "xyzabc123nonsense" | tokens=['xyzabc123nonsense'] | bm25_query=0.19ms | results=0 (top_k=5, role=None, category=None)
+2026-08-04 15:26:55,590 [INFO] Query: "học phí một học kỳ" | tokens=['học', 'phí', 'học', 'kỳ'] | bm25_query=0.46ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:26:55,593 [INFO] Query: "học phí một học kỳ" | tokens=['học', 'phí', 'học', 'kỳ'] | bm25_query=0.65ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:55,620 [INFO] Query: "học phí một học kỳ" | tokens=['học', 'phí', 'học', 'kỳ'] | bm25_query=0.86ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:55,672 [INFO] Query: "điều kiện xét học bổng" | tokens=['điều', 'kiện', 'xét', 'học', 'bổng'] | bm25_query=0.50ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:26:55,674 [INFO] Query: "điều kiện xét học bổng" | tokens=['điều', 'kiện', 'xét', 'học', 'bổng'] | bm25_query=0.86ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:55,701 [INFO] Query: "điều kiện xét học bổng" | tokens=['điều', 'kiện', 'xét', 'học', 'bổng'] | bm25_query=0.92ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:55,751 [INFO] Query: "đặt phòng học thư viện" | tokens=['đặt', 'phòng', 'học', 'thư', 'viện'] | bm25_query=0.53ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:26:55,754 [INFO] Query: "đặt phòng học thư viện" | tokens=['đặt', 'phòng', 'học', 'thư', 'viện'] | bm25_query=1.37ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:55,777 [INFO] Query: "đặt phòng học thư viện" | tokens=['đặt', 'phòng', 'học', 'thư', 'viện'] | bm25_query=1.06ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:26:55,801 [INFO] Query: "quy trình xét duyệt" | tokens=['quy', 'trình', 'xét', 'duyệt'] | bm25_query=0.77ms | results=12 (top_k=12, role=seller, category=None)
+2026-08-04 15:37:28,833 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 20.6ms
+2026-08-04 15:37:28,835 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | tokens=['what', 'tuition', 'fee', 'rmit', 'vietnam'] | bm25_query=1.23ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:38:10,766 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 20.6ms
+2026-08-04 15:38:10,767 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.20ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:39:15,805 [INFO] Query: "Làm sao để đặt phòng học nhóm ở thư viện?" | tokens=['làm', 'sao', 'đặt', 'phòng', 'học', 'nhóm', 'thư', 'viện'] | bm25_query=2.13ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:39:30,825 [INFO] Query: "Sinh viên quốc tế có những học bổng nào?" | tokens=['sinh', 'viên', 'quốc', 'tế', 'học', 'bổng', 'nào'] | bm25_query=2.31ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:39:44,195 [INFO] Query: "Cách nấu phở bò ngon?" | tokens=['cách', 'nấu', 'phở', 'bò', 'ngon'] | bm25_query=0.78ms | results=5 (top_k=20, role=None, category=None)
+2026-08-04 15:40:17,929 [INFO] Query: "Học phí RMIT và học phí Harvard chênh nhau bao nhiêu?" | tokens=['học', 'phí', 'rmit', 'học', 'phí', 'harvard', 'chênh', 'nhau', 'bao', 'nhiêu'] | bm25_query=1.67ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:40:34,771 [INFO] Query: "What scholarships are available?" | tokens=['what', 'scholarships', 'available'] | bm25_query=0.58ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:40:58,019 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.07ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:41:25,924 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.05ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:43:14,985 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 20.4ms
+2026-08-04 15:43:14,985 [INFO] Query: "tuition fee" | tokens=['tuition', 'fee'] | bm25_query=0.25ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:43:14,987 [INFO] Query: "scholarship eligibility" | tokens=['scholarship', 'eligibility'] | bm25_query=0.21ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:43:14,988 [INFO] Query: "library study room" | tokens=['library', 'study', 'room'] | bm25_query=0.22ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 15:43:14,989 [INFO] Query: "tuition fee payment policy" | tokens=['tuition', 'fee', 'payment', 'policy'] | bm25_query=0.42ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:43:27,879 [INFO] Query: "xyzabc123nonsense" | tokens=['xyzabc123nonsense'] | bm25_query=0.29ms | results=0 (top_k=12, role=None, category=None)
+2026-08-04 15:43:33,255 [INFO] Query: "test" | tokens=['test'] | bm25_query=0.20ms | results=1 (top_k=8, role=None, category=None)
+2026-08-04 15:43:37,738 [INFO] Query: "university tuition policy" | tokens=['university', 'tuition', 'policy'] | bm25_query=0.65ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:43:37,763 [INFO] Query: "tuition fee payment" | tokens=['tuition', 'fee', 'payment'] | bm25_query=0.60ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:43:38,281 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | tokens=['what', 'tuition', 'fee', 'rmit', 'vietnam'] | bm25_query=1.08ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:46:20,655 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 19.8ms
+2026-08-04 15:46:20,655 [INFO] Query: "tuition fee" | tokens=['tuition', 'fee'] | bm25_query=0.27ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:46:20,657 [INFO] Query: "scholarship eligibility" | tokens=['scholarship', 'eligibility'] | bm25_query=0.18ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:46:20,658 [INFO] Query: "library study room" | tokens=['library', 'study', 'room'] | bm25_query=0.25ms | results=5 (top_k=5, role=None, category=None)
+2026-08-04 15:46:20,660 [INFO] Query: "tuition fee payment policy" | tokens=['tuition', 'fee', 'payment', 'policy'] | bm25_query=0.28ms | results=3 (top_k=3, role=None, category=None)
+2026-08-04 15:46:26,316 [INFO] Query: "xyzabc123nonsense" | tokens=['xyzabc123nonsense'] | bm25_query=0.26ms | results=0 (top_k=12, role=None, category=None)
+2026-08-04 15:46:34,758 [INFO] Query: "test" | tokens=['test'] | bm25_query=0.47ms | results=1 (top_k=8, role=None, category=None)
+2026-08-04 15:46:36,299 [INFO] Query: "university tuition policy" | tokens=['university', 'tuition', 'policy'] | bm25_query=0.57ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:46:36,327 [INFO] Query: "tuition fee payment" | tokens=['tuition', 'fee', 'payment'] | bm25_query=0.60ms | results=12 (top_k=12, role=None, category=None)
+2026-08-04 15:46:36,844 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | tokens=['what', 'tuition', 'fee', 'rmit', 'vietnam'] | bm25_query=0.76ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:52:13,074 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 21.1ms
+2026-08-04 15:52:13,076 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.62ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:52:22,950 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.56ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:53:21,083 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=2.26ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:53:24,010 [INFO] Query: "Cách nấu phở bò ngon?" | tokens=['cách', 'nấu', 'phở', 'bò', 'ngon'] | bm25_query=1.50ms | results=5 (top_k=20, role=None, category=None)
+2026-08-04 15:54:43,047 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.14ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:54:44,673 [INFO] Query: "Cách nấu phở bò ngon?" | tokens=['cách', 'nấu', 'phở', 'bò', 'ngon'] | bm25_query=1.00ms | results=5 (top_k=20, role=None, category=None)
+2026-08-04 15:54:45,693 [INFO] Query: "Cách nấu phở bò ngon?" | tokens=['cách', 'nấu', 'phở', 'bò', 'ngon'] | bm25_query=1.43ms | results=5 (top_k=20, role=None, category=None)
+2026-08-04 15:55:30,762 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.57ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:55:32,685 [INFO] Query: "Cách nấu phở bò ngon?" | tokens=['cách', 'nấu', 'phở', 'bò', 'ngon'] | bm25_query=0.68ms | results=5 (top_k=20, role=None, category=None)
+2026-08-04 15:59:01,470 [INFO] ✓ Đã dựng BM25 index: 504 chunk (bỏ 0 chunk rỗng sau tokenize) | avgdl=86.8 | 103.8ms
+2026-08-04 15:59:01,474 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.69ms | results=20 (top_k=20, role=None, category=None)
+2026-08-04 15:59:12,273 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | tokens=['học', 'phí', 'tại', 'rmit', 'vietnam', 'bao', 'nhiêu'] | bm25_query=1.97ms | results=20 (top_k=20, role=None, category=None)

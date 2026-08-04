@@ -1,0 +1,44 @@
+{
+  "measured_at": "2026-08-04T08:18:20Z",
+  "relevant_queries": [
+    "học phí một học kỳ",
+    "điều kiện xét học bổng",
+    "đặt phòng học thư viện",
+    "đăng ký ký túc xá",
+    "tuition payment deadline"
+  ],
+  "relevant_scores": [
+    0.6439,
+    0.6719,
+    0.6019,
+    0.5645,
+    0.7103
+  ],
+  "relevant_stats": {
+    "min": 0.5645,
+    "max": 0.7103,
+    "mean": 0.6385
+  },
+  "irrelevant_queries": [
+    "công thức nấu phở",
+    "xyzabc123nonsense",
+    "giá bitcoin hôm nay",
+    "cách sửa xe máy",
+    "lịch thi đấu Ngoại hạng Anh"
+  ],
+  "irrelevant_scores": [
+    0.3773,
+    0.3866,
+    0.4641,
+    0.4606,
+    0.404
+  ],
+  "irrelevant_stats": {
+    "min": 0.3773,
+    "max": 0.4641,
+    "mean": 0.41852
+  },
+  "margin": 0.5,
+  "suggested_threshold": 0.5285,
+  "overlap": false
+}

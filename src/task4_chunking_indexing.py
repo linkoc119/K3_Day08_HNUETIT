@@ -40,6 +40,7 @@ import argparse
 import csv
 import logging
 import re
+import threading
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -97,9 +98,13 @@ BUYER_KEYWORDS = {
     "student", "applicant", "you must pay", "deadline", "eligibility",
 }
 SELLER_KEYWORDS = {
-    "nhà trường", "phòng đào tạo", "hội đồng xét duyệt", "trách nhiệm của trường",
-    "the university reserves", "the college shall", "approval process", "refund policy",
+    "nhà trường", "phòng đào tạo", "hội đồng", "trách nhiệm của trường", "xét duyệt",
+    "reserves the right", "committee", "approval process", "refund",
 }
+# Lưu ý: bản đầu dùng "the university reserves", "the college shall", "refund policy"
+# (cụm cứng theo gợi ý của đề bài) nhưng grep trực tiếp trên corpus cho thấy RMIT dùng
+# cách diễn đạt khác ("reserves the right", "Committee", "refund" đứng một mình...) nên
+# 3 cụm gốc không khớp lần nào → 0% chunk "seller". Đã thay bằng cụm/từ khớp thực tế.
 
 
 def _setup_logger() -> logging.Logger:
@@ -134,6 +139,54 @@ def _get_embedding_model() -> SentenceTransformer:
         logger.info("⏳ Đang tải embedding model bge-m3 (~2.2GB nếu chưa cache, có thể mất vài phút)...")
         _embedding_model = SentenceTransformer(EMBEDDING_MODEL)
     return _embedding_model
+
+
+def get_embedding_model() -> SentenceTransformer:
+    """Alias public của _get_embedding_model() — để Task 5 (và các Task sau dùng
+    lại vector store này) import chung 1 singleton thay vì tự load lại model
+    (~2.2GB, vài giây) mỗi lần gọi."""
+    return _get_embedding_model()
+
+
+_chroma_client: chromadb.ClientAPI | None = None
+_chroma_client_lock = threading.Lock()
+
+
+def _get_chroma_client() -> chromadb.ClientAPI:
+    """Singleton PersistentClient dùng chung cho toàn process.
+
+    PHÁT HIỆN THỰC TẾ (không phải suy đoán): tạo nhiều PersistentClient trỏ
+    cùng CHROMA_DIR đồng thời từ nhiều thread (vd Task 9 chạy semantic_search
+    và lexical_search song song bằng ThreadPoolExecutor) làm hỏng state nội bộ
+    của chromadb — lỗi ngẫu nhiên "'RustBindingsAPI' object has no attribute
+    'bindings'" hoặc KeyError ở lần gọi ĐẦU TIÊN trong process. threading.Lock()
+    (double-checked locking) đảm bảo chỉ 1 thread khởi tạo client, các thread
+    khác chờ rồi dùng lại đúng 1 instance đã tạo.
+    """
+    global _chroma_client
+    if _chroma_client is None:
+        with _chroma_client_lock:
+            if _chroma_client is None:
+                _chroma_client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+    return _chroma_client
+
+
+def get_collection() -> chromadb.Collection:
+    """Mở collection đã index ở Task 4, CHỈ ĐỌC — không tạo mới.
+
+    Dùng client.get_collection() thay vì get_or_create_collection(): nếu Task 4
+    chưa chạy, phải báo lỗi rõ ràng ngay tại đây thay vì âm thầm tạo ra 1
+    collection rỗng khiến nơi gọi (vd Task 5 semantic_search) nhận về 0 kết quả
+    và tưởng nhầm là do query dở chứ không phải do chưa index.
+    """
+    client = _get_chroma_client()
+    try:
+        return client.get_collection(name=COLLECTION_NAME)
+    except Exception as exc:
+        raise RuntimeError(
+            f"Collection '{COLLECTION_NAME}' không tồn tại trong {CHROMA_DIR}. "
+            "Chưa chạy Task 4, hãy chạy `python src/task4_chunking_indexing.py` trước."
+        ) from exc
 
 
 def sanitize_metadata(metadata: dict[str, Any]) -> dict[str, str | int | float | bool]:
@@ -331,7 +384,7 @@ def index_to_vectorstore(chunks: list[dict[str, Any]], reset: bool = False) -> N
     trả về kết quả rác từ dữ liệu cũ.
     """
     CHROMA_DIR.mkdir(parents=True, exist_ok=True)
-    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+    client = _get_chroma_client()
 
     if reset:
         try:
@@ -390,7 +443,7 @@ def _write_chunks_report(chunks: list[dict[str, Any]]) -> None:
 def validate_index(chunks: list[dict[str, Any]]) -> None:
     """Kiểm tra sau khi index: đối chiếu count, phân bố customer_role, 3 truy vấn thử,
     và xuất _chunks_report.csv."""
-    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+    client = _get_chroma_client()
     collection = client.get_or_create_collection(name=COLLECTION_NAME, metadata={"hnsw:space": "cosine"})
     db_count = collection.count()
 

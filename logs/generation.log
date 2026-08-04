@@ -1,0 +1,12 @@
+2026-08-04 15:37:47,829 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | model=openai/gpt-oss-20b:free | tokens_in=1713 tokens_out=271 | latency=19222.0ms | coverage=0.2 hallucinated=0 refused=False
+2026-08-04 15:39:15,798 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | model=openai/gpt-oss-20b:free | tokens_in=1740 tokens_out=755 | latency=65264.7ms | coverage=0.0 hallucinated=0 refused=True
+2026-08-04 15:39:30,820 [INFO] Query: "Làm sao để đặt phòng học nhóm ở thư viện?" | model=openai/gpt-oss-20b:free | tokens_in=1570 tokens_out=621 | latency=15020.6ms | coverage=0.8 hallucinated=0 refused=True
+2026-08-04 15:39:44,191 [INFO] Query: "Sinh viên quốc tế có những học bổng nào?" | model=openai/gpt-oss-20b:free | tokens_in=1517 tokens_out=360 | latency=13370.9ms | coverage=0.4 hallucinated=0 refused=False
+2026-08-04 15:40:17,925 [INFO] Query: "Cách nấu phở bò ngon?" | model=openai/gpt-oss-20b:free | tokens_in=1400 tokens_out=263 | latency=33733.6ms | coverage=0.0 hallucinated=0 refused=True
+2026-08-04 15:40:34,769 [INFO] Query: "Học phí RMIT và học phí Harvard chênh nhau bao nhiêu?" | model=openai/gpt-oss-20b:free | tokens_in=1732 tokens_out=361 | latency=16843.3ms | coverage=0.2 hallucinated=0 refused=False
+2026-08-04 15:40:58,016 [INFO] Query: "What scholarships are available?" | model=openai/gpt-oss-20b:free | tokens_in=1690 tokens_out=519 | latency=23247.4ms | coverage=0.2 hallucinated=0 refused=False
+2026-08-04 15:44:02,399 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | model=openai/gpt-oss-20b:free | tokens_in=1713 tokens_out=386 | latency=24121.5ms | coverage=0.6 hallucinated=0 refused=True
+2026-08-04 15:46:50,410 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | model=openai/gpt-oss-20b:free | tokens_in=1713 tokens_out=416 | latency=13568.1ms | coverage=0.6 hallucinated=0 refused=False
+2026-08-04 15:52:37,733 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | model=openai/gpt-oss-20b:free | tokens_in=1740 tokens_out=353 | latency=14787.1ms | coverage=0.4 hallucinated=0 refused=True
+2026-08-04 15:55:16,704 [INFO] Query: "Cách nấu phở bò ngon?" | model=openai/gpt-oss-20b:free | tokens_in=1400 tokens_out=363 | latency=31014.4ms | coverage=0.0 hallucinated=0 refused=True
+2026-08-04 15:59:43,470 [INFO] Query: "Học phí tại RMIT Vietnam là bao nhiêu?" | model=openai/gpt-oss-20b:free | tokens_in=1740 tokens_out=680 | latency=31200.5ms | coverage=0.4 hallucinated=0 refused=True

@@ -1,0 +1,201 @@
+2026-08-04 14:58:53,565 [INFO] Tìm thấy 9 file .md trong /home/long/project/K3_Day08_HNUETIT/data/standardized
+2026-08-04 14:58:53,565 [INFO] → Convert + upload: accommodation-services-rmit.md
+2026-08-04 14:58:56,355 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:00,243 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:04,074 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:08,079 [INFO]   ✓ accommodation-services-rmit.md -> pageindex_doc_id=pi-cmsed9tfh0gff01pgq5jdtn3v status=completed
+2026-08-04 14:59:08,079 [INFO] → Convert + upload: course-registration-guide-rmit.md
+2026-08-04 14:59:10,531 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:14,270 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:18,165 [INFO]   ... status=completed retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:22,220 [INFO]   ✓ course-registration-guide-rmit.md -> pageindex_doc_id=pi-cmseda4bx0gfg01pgxjhap0vm status=completed
+2026-08-04 14:59:22,222 [INFO] → Convert + upload: scholarship-terms-and-conditions-rmit.md
+2026-08-04 14:59:26,203 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:29,928 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:33,698 [INFO]   ✓ scholarship-terms-and-conditions-rmit.md -> pageindex_doc_id=pi-cmsedafvy0gfh01pgtho5pm8o status=completed
+2026-08-04 14:59:33,700 [INFO] → Convert + upload: tuition-fees-rmit.md
+2026-08-04 14:59:37,865 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:41,714 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:45,468 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:49,229 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:53,613 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 14:59:57,897 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:01,778 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:05,565 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:10,943 [INFO]   ✓ tuition-fees-rmit.md -> pageindex_doc_id=pi-cmsedapen0gfi01pgg3cyrl9p status=completed
+2026-08-04 15:00:10,943 [INFO] → Convert + upload: campus-events-rmit.md
+2026-08-04 15:00:13,446 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:17,198 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:20,966 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:24,980 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:28,941 [INFO]   ✓ campus-events-rmit.md -> pageindex_doc_id=pi-cmsedbgzp0gfj01pg9tfyrm4d status=completed
+2026-08-04 15:00:28,942 [INFO] → Convert + upload: course-registration-notice-rmit.md
+2026-08-04 15:00:31,225 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:35,093 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:39,057 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:42,785 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:46,827 [INFO]   ✓ course-registration-notice-rmit.md -> pageindex_doc_id=pi-cmsedbuqc0gfk01pg3skhdeq7 status=completed
+2026-08-04 15:00:46,829 [INFO] → Convert + upload: library-services-rmit.md
+2026-08-04 15:00:49,204 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:53,127 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:00:57,175 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:01,182 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:05,361 [INFO]   ✓ library-services-rmit.md -> pageindex_doc_id=pi-cmsedc8n10gfl01pgrt8kqsz7 status=completed
+2026-08-04 15:01:05,386 [INFO] → Convert + upload: scholarship-announcement-rmit.md
+2026-08-04 15:01:08,014 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:11,759 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:15,693 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:19,460 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:24,128 [INFO]   ✓ scholarship-announcement-rmit.md -> pageindex_doc_id=pi-cmsedcn0r0gfp01pg5v8zkks4 status=completed
+2026-08-04 15:01:24,131 [INFO] → Convert + upload: student-support-rmit.md
+2026-08-04 15:01:27,390 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:31,256 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:35,350 [INFO]   ... status=processing retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:41,193 [INFO]   ... status=completed retrieval_ready=False, poll lại sau 3s
+2026-08-04 15:01:45,367 [INFO]   ✓ student-support-rmit.md -> pageindex_doc_id=pi-cmsedd2190gfq01pgceuv7ov4 status=completed
+2026-08-04 15:03:08,946 [INFO] Tìm thấy 9 file .md trong /home/long/project/K3_Day08_HNUETIT/data/standardized
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): accommodation-services-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): course-registration-guide-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): scholarship-terms-and-conditions-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): tuition-fees-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): campus-events-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): course-registration-notice-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): library-services-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): scholarship-announcement-rmit.md
+2026-08-04 15:03:08,947 [INFO]   SKIP (đã upload): student-support-rmit.md
+2026-08-04 15:03:38,382 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:03:40,122 [WARNING] ⚠ [DEPRECATED] submit_query: Retrieval endpoints are deprecated. Use the chat-completion API: https://docs.pageindex.ai/endpoints#-chat-api-beta
+2026-08-04 15:03:56,322 [INFO] Query: "tuition fee payment methods" | 5 document truy vấn | 10 item thu được → 5 kết quả | 17939.3ms
+2026-08-04 15:03:56,322 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:04:21,727 [INFO] Query: "học phí thanh toán thế nào" | 5 document truy vấn | 25 item thu được → 5 kết quả | 25405.4ms
+2026-08-04 15:04:21,728 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:04:45,617 [INFO] Query: "điều kiện xét học bổng" | 5 document truy vấn | 11 item thu được → 5 kết quả | 23889.0ms
+2026-08-04 15:04:45,617 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:04:56,158 [INFO] Query: "công thức nấu phở" | 5 document truy vấn | 0 item thu được → 0 kết quả | 10540.9ms
+2026-08-04 15:05:43,203 [ERROR] ✗ Thiếu PAGEINDEX_API_KEY. Đăng ký tại https://pageindex.ai để lấy key, rồi thêm vào .env: PAGEINDEX_API_KEY=...
+2026-08-04 15:07:18,830 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:07:20,920 [WARNING] ⚠ [DEPRECATED] submit_query: Retrieval endpoints are deprecated. Use the chat-completion API: https://docs.pageindex.ai/endpoints#-chat-api-beta
+2026-08-04 15:13:29,001 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:13:30,432 [WARNING] ⚠ [DEPRECATED] submit_query: Retrieval endpoints are deprecated. Use the chat-completion API: https://docs.pageindex.ai/endpoints#-chat-api-beta
+2026-08-04 15:13:50,934 [INFO] Query: "tuition fee" | 5 document truy vấn | 35 item thu được → 2 kết quả | 21933.1ms
+2026-08-04 15:20:15,802 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:20:17,289 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:17,513 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:17,514 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:17,609 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:17,680 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:17,681 [INFO] Query: "What is the tuition fee at RMIT Vietnam?" | 5 document truy vấn | 0 item thu được → 0 kết quả | 1878.6ms
+2026-08-04 15:20:28,993 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:20:30,010 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:30,279 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:30,395 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:30,396 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:30,397 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:20:30,398 [INFO] Query: "xyzabc123nonsense" | 5 document truy vấn | 0 item thu được → 0 kết quả | 1404.9ms
+2026-08-04 15:25:35,925 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:26:22,349 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:22,350 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:22,350 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:22,369 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:22,370 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:22,370 [INFO] Query: "tuition fee" | 5 document truy vấn | 0 item thu được → 0 kết quả | 46445.1ms
+2026-08-04 15:26:22,424 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:26:23,579 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:23,638 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:23,638 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:23,638 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:24,002 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:24,003 [INFO] Query: "xyzabc123nonsense" | 5 document truy vấn | 0 item thu được → 0 kết quả | 1578.9ms
+2026-08-04 15:26:24,027 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:26:25,423 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:25,423 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:25,423 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:25,757 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:25,757 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:25,759 [INFO] Query: "test" | 5 document truy vấn | 0 item thu được → 0 kết quả | 1731.7ms
+2026-08-04 15:26:53,675 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:26:55,530 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:55,531 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:55,533 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:55,531 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:55,533 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:26:55,535 [INFO] Query: "xyzabc123nonsense" | 5 document truy vấn | 0 item thu được → 0 kết quả | 1859.7ms
+2026-08-04 15:39:44,225 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:40:04,949 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:40:04,950 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:40:04,951 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:40:04,951 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:40:04,951 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:40:04,954 [INFO] Query: "Cách nấu phở bò ngon?" | 5 document truy vấn | 0 item thu được → 0 kết quả | 20727.9ms
+2026-08-04 15:43:15,150 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:43:26,746 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:26,747 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:27,872 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:27,872 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:27,872 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:27,875 [INFO] Query: "tuition fee" | 5 document truy vấn | 0 item thu được → 0 kết quả | 12725.1ms
+2026-08-04 15:43:27,909 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:43:32,797 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:32,798 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:33,248 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:33,249 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:33,249 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:33,251 [INFO] Query: "xyzabc123nonsense" | 5 document truy vấn | 0 item thu được → 0 kết quả | 5342.4ms
+2026-08-04 15:43:33,275 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:43:34,911 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:34,964 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:35,518 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:37,733 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:37,733 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:43:37,734 [INFO] Query: "test" | 5 document truy vấn | 0 item thu được → 0 kết quả | 4459.3ms
+2026-08-04 15:46:20,810 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:46:26,306 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:26,308 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:26,309 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:26,309 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:26,309 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:26,312 [INFO] Query: "tuition fee" | 5 document truy vấn | 0 item thu được → 0 kết quả | 5501.7ms
+2026-08-04 15:46:26,347 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:46:27,086 [WARNING] ⚠ lỗi server 502, thử lại sau 2s (lần 1/3)...
+2026-08-04 15:46:27,352 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:27,352 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:27,352 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:27,352 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:29,942 [WARNING] ⚠ lỗi server 502, thử lại sau 4s (lần 2/3)...
+2026-08-04 15:46:34,753 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:34,755 [INFO] Query: "xyzabc123nonsense" | 5 document truy vấn | 0 item thu được → 0 kết quả | 8407.7ms
+2026-08-04 15:46:34,779 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:46:35,572 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:35,692 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:35,692 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:35,692 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:36,294 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:46:36,295 [INFO] Query: "test" | 5 document truy vấn | 0 item thu được → 0 kết quả | 1515.8ms
+2026-08-04 15:53:24,040 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:54:32,281 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:32,282 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:32,414 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:32,415 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:32,416 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:32,417 [INFO] Query: "Cách nấu phở bò ngon?" | 5 document truy vấn | 0 item thu được → 0 kết quả | 68376.9ms
+2026-08-04 15:54:44,704 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:54:45,534 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:45,535 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:45,626 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:45,627 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:45,687 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:45,688 [INFO] Query: "Cách nấu phở bò ngon?" | 5 document truy vấn | 0 item thu được → 0 kết quả | 983.6ms
+2026-08-04 15:54:45,725 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:54:47,164 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:47,251 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:47,253 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:47,253 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:47,829 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:54:47,830 [INFO] Query: "Cách nấu phở bò ngon?" | 5 document truy vấn | 0 item thu được → 0 kết quả | 2104.8ms
+2026-08-04 15:55:32,716 [INFO]   Giới hạn 5/9 document để tránh tốn quota.
+2026-08-04 15:55:33,944 [ERROR] ✗ Lỗi submit_query cho pi-cmseda4bx0gfg01pgxjhap0vm: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:55:33,945 [ERROR] ✗ Lỗi submit_query cho pi-cmsed9tfh0gff01pgq5jdtn3v: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:55:33,946 [ERROR] ✗ Lỗi submit_query cho pi-cmsedafvy0gfh01pgtho5pm8o: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:55:33,946 [ERROR] ✗ Lỗi submit_query cho pi-cmsedbgzp0gfj01pg9tfyrm4d: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:55:33,945 [ERROR] ✗ Lỗi submit_query cho pi-cmsedapen0gfi01pgg3cyrl9p: PageIndex API lỗi 403: {"detail":"Insufficient credits. Purchase more at https://dash.pageindex.ai/subscription."}
+2026-08-04 15:55:33,950 [INFO] Query: "Cách nấu phở bò ngon?" | 5 document truy vấn | 0 item thu được → 0 kết quả | 1232.2ms

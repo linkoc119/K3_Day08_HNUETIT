@@ -1,0 +1,247 @@
+2026-08-04 13:42:32,910 [INFO] RRF: 6 candidate vào (2 ranker, 4 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.05ms
+2026-08-04 13:42:32,914 [INFO] MMR: 3 candidate vào → 3 ra | λ=1.0 | 3.6ms
+2026-08-04 13:42:58,634 [INFO] RRF: 40 candidate vào (2 ranker, 35 chunk duy nhất sau gộp) → 5 ra | k=60 | 0.09ms
+2026-08-04 13:42:58,666 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.7 | 10.0ms
+2026-08-04 13:43:33,640 [INFO] ⏳ Đang tải cross-encoder local jinaai/jina-reranker-v2-base-multilingual (lần đầu có thể mất vài phút)...
+2026-08-04 13:43:37,529 [WARNING] ⚠ Cross-encoder local lỗi: This modeling file requires the following packages that were not found in your environment: einops. Run `pip install einops`. Thử fallback Jina API...
+2026-08-04 13:45:39,203 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 13:45:39,204 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,204 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,204 [INFO] RRF: 2 candidate vào (1 ranker, 2 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.19ms
+2026-08-04 13:45:39,205 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,206 [INFO] RRF: 10 candidate vào (1 ranker, 10 chunk duy nhất sau gộp) → 3 ra | k=60 | 0.55ms
+2026-08-04 13:45:39,207 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 13:45:39,207 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,207 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,207 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 13:45:39,207 [INFO] RRF: 3 candidate vào (1 ranker, 3 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.19ms
+2026-08-04 13:45:54,714 [INFO] RRF: 6 candidate vào (2 ranker, 4 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.03ms
+2026-08-04 13:45:54,715 [INFO] MMR: 3 candidate vào → 3 ra | λ=1.0 | 0.3ms
+2026-08-04 13:46:07,651 [INFO] ⏳ Đang tải cross-encoder local jinaai/jina-reranker-v2-base-multilingual (lần đầu có thể mất vài phút)...
+2026-08-04 13:46:12,870 [WARNING] ⚠ Cross-encoder local lỗi: cannot import name 'create_position_ids_from_input_ids' from 'transformers.models.xlm_roberta.modeling_xlm_roberta' (/home/long/project/K3_Day08_HNUETIT/.venv/lib/python3.14/site-packages/transformers/models/xlm_roberta/modeling_xlm_roberta.py). Thử fallback Jina API...
+2026-08-04 13:48:00,928 [INFO] ⏳ Đang tải cross-encoder local BAAI/bge-reranker-v2-m3 (lần đầu có thể mất vài phút)...
+2026-08-04 14:30:20,022 [INFO] Cross-encoder (local): 2 candidate vào → 2 ra | 2539093.5ms
+2026-08-04 14:31:35,067 [INFO] ⏳ Đang tải cross-encoder local BAAI/bge-reranker-v2-m3 (lần đầu có thể mất vài phút)...
+2026-08-04 14:31:59,602 [INFO] Cross-encoder (local): 2 candidate vào → 2 ra | 147.2ms
+2026-08-04 14:32:27,813 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 14:32:27,813 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,813 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,814 [INFO] RRF: 2 candidate vào (1 ranker, 2 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.13ms
+2026-08-04 14:32:27,814 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,815 [INFO] RRF: 10 candidate vào (1 ranker, 10 chunk duy nhất sau gộp) → 3 ra | k=60 | 0.41ms
+2026-08-04 14:32:27,816 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 14:32:27,816 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,816 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,816 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:32:27,816 [INFO] RRF: 3 candidate vào (1 ranker, 3 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.13ms
+2026-08-04 14:33:19,161 [INFO] RRF: 6 candidate vào (2 ranker, 4 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.04ms
+2026-08-04 14:33:19,163 [INFO] MMR: 3 candidate vào → 3 ra | λ=1.0 | 1.8ms
+2026-08-04 14:33:30,130 [INFO] RRF: 40 candidate vào (2 ranker, 35 chunk duy nhất sau gộp) → 5 ra | k=60 | 0.08ms
+2026-08-04 14:33:30,161 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.7 | 9.5ms
+2026-08-04 14:33:30,161 [INFO] ⏳ Đang tải cross-encoder local BAAI/bge-reranker-v2-m3 (lần đầu có thể mất vài phút)...
+2026-08-04 14:33:39,006 [WARNING] ⚠ Cross-encoder local lỗi: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 3.63 GiB of which 5.88 MiB is free. Including non-PyTorch memory, this process has 3.62 GiB memory in use. Of the allocated memory 3.54 GiB is allocated by PyTorch, and 10.75 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf). Thử fallback Jina API...
+2026-08-04 14:33:39,258 [INFO] RRF: 10 candidate vào (2 ranker, 10 chunk duy nhất sau gộp) → 1 ra | k=60 | 0.03ms
+2026-08-04 14:33:39,294 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.3 | 10.2ms
+2026-08-04 14:33:39,330 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.9 | 10.1ms
+2026-08-04 14:34:32,745 [INFO] RRF: 6 candidate vào (2 ranker, 4 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.04ms
+2026-08-04 14:34:32,746 [INFO] MMR: 3 candidate vào → 3 ra | λ=1.0 | 0.3ms
+2026-08-04 14:34:45,780 [INFO] RRF: 40 candidate vào (2 ranker, 35 chunk duy nhất sau gộp) → 5 ra | k=60 | 0.10ms
+2026-08-04 14:34:45,816 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.7 | 10.0ms
+2026-08-04 14:34:45,817 [INFO] ⏳ Đang tải cross-encoder local BAAI/bge-reranker-v2-m3 (lần đầu có thể mất vài phút)...
+2026-08-04 14:35:05,550 [INFO] Cross-encoder (local): 35 candidate vào → 5 ra | 11664.3ms
+2026-08-04 14:35:05,597 [INFO] RRF: 10 candidate vào (2 ranker, 10 chunk duy nhất sau gộp) → 1 ra | k=60 | 0.04ms
+2026-08-04 14:35:05,634 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.3 | 10.6ms
+2026-08-04 14:35:05,671 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.9 | 10.1ms
+2026-08-04 14:36:47,144 [INFO] MMR: 87 candidate vào → 5 ra | λ=0.3 | 17.6ms
+2026-08-04 14:36:47,183 [INFO] MMR: 87 candidate vào → 5 ra | λ=0.9 | 16.6ms
+2026-08-04 14:37:57,054 [INFO] RRF: 6 candidate vào (2 ranker, 4 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.05ms
+2026-08-04 14:37:57,054 [INFO] MMR: 3 candidate vào → 3 ra | λ=1.0 | 0.3ms
+2026-08-04 14:38:08,167 [INFO] RRF: 40 candidate vào (2 ranker, 35 chunk duy nhất sau gộp) → 5 ra | k=60 | 0.11ms
+2026-08-04 14:38:08,199 [INFO] MMR: 35 candidate vào → 5 ra | λ=0.7 | 9.7ms
+2026-08-04 14:38:08,199 [INFO] ⏳ Đang tải cross-encoder local BAAI/bge-reranker-v2-m3 (lần đầu có thể mất vài phút)...
+2026-08-04 14:38:25,746 [INFO] Cross-encoder (local): 35 candidate vào → 5 ra | 10423.4ms
+2026-08-04 14:38:25,791 [INFO] RRF: 10 candidate vào (2 ranker, 10 chunk duy nhất sau gộp) → 1 ra | k=60 | 0.05ms
+2026-08-04 14:38:25,873 [INFO] MMR: 87 candidate vào → 5 ra | λ=0.3 | 19.3ms
+2026-08-04 14:38:25,922 [INFO] MMR: 87 candidate vào → 5 ra | λ=0.9 | 22.0ms
+2026-08-04 14:38:50,778 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 14:38:50,778 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,778 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,778 [INFO] RRF: 2 candidate vào (1 ranker, 2 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.14ms
+2026-08-04 14:38:50,779 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 14:38:50,779 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,779 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,779 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,779 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,779 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,780 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,780 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,780 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,780 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,780 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,780 [INFO] RRF: 10 candidate vào (1 ranker, 10 chunk duy nhất sau gộp) → 3 ra | k=60 | 0.38ms
+2026-08-04 14:38:50,781 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 14:38:50,781 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,781 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,781 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 14:38:50,781 [INFO] RRF: 3 candidate vào (1 ranker, 3 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.15ms
+2026-08-04 15:13:28,847 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:13:28,847 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,848 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,848 [INFO] RRF: 2 candidate vào (1 ranker, 2 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.15ms
+2026-08-04 15:13:28,849 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,849 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,850 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,850 [INFO] RRF: 10 candidate vào (1 ranker, 10 chunk duy nhất sau gộp) → 3 ra | k=60 | 0.40ms
+2026-08-04 15:13:28,851 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:13:28,851 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,851 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,851 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:13:28,851 [INFO] RRF: 3 candidate vào (1 ranker, 3 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.14ms
+2026-08-04 15:20:28,928 [INFO] RRF: 24 candidate vào (2 ranker, 20 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.10ms
+2026-08-04 15:20:28,964 [INFO] RRF: 24 candidate vào (2 ranker, 21 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:20:28,993 [INFO] RRF: 12 candidate vào (1 ranker, 12 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.05ms
+2026-08-04 15:20:30,429 [INFO] RRF: 5 candidate vào (1 ranker, 5 chunk duy nhất sau gộp) → 1 ra | k=60 | 0.04ms
+2026-08-04 15:20:30,484 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:20:30,511 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:20:30,567 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:20:30,598 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.06ms
+2026-08-04 15:20:30,660 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:20:30,691 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.06ms
+2026-08-04 15:20:30,722 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.12ms
+2026-08-04 15:25:35,765 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:25:35,765 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,765 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,765 [INFO] RRF: 2 candidate vào (1 ranker, 2 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.16ms
+2026-08-04 15:25:35,766 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:25:35,766 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,766 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,766 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,766 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,767 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,767 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,767 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,767 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,767 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,767 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,767 [INFO] RRF: 10 candidate vào (1 ranker, 10 chunk duy nhất sau gộp) → 3 ra | k=60 | 0.44ms
+2026-08-04 15:25:35,768 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:25:35,768 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,768 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,768 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:25:35,768 [INFO] RRF: 3 candidate vào (1 ranker, 3 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.15ms
+2026-08-04 15:26:22,424 [INFO] RRF: 12 candidate vào (1 ranker, 12 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.05ms
+2026-08-04 15:26:24,027 [INFO] RRF: 9 candidate vào (2 ranker, 9 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.04ms
+2026-08-04 15:26:25,783 [INFO] RRF: 24 candidate vào (2 ranker, 21 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:26:25,808 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:26:53,587 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.08ms
+2026-08-04 15:26:53,618 [INFO] RRF: 24 candidate vào (2 ranker, 20 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.12ms
+2026-08-04 15:26:53,648 [INFO] RRF: 24 candidate vào (2 ranker, 21 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:26:53,675 [INFO] RRF: 12 candidate vào (1 ranker, 12 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.05ms
+2026-08-04 15:26:55,565 [INFO] RRF: 5 candidate vào (1 ranker, 5 chunk duy nhất sau gộp) → 1 ra | k=60 | 0.04ms
+2026-08-04 15:26:55,618 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:26:55,646 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.08ms
+2026-08-04 15:26:55,699 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:26:55,726 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:26:55,775 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.06ms
+2026-08-04 15:26:55,798 [INFO] RRF: 24 candidate vào (2 ranker, 19 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.08ms
+2026-08-04 15:26:55,821 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:37:38,490 [INFO] RRF: 40 candidate vào (2 ranker, 34 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.11ms
+2026-08-04 15:38:20,753 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.10ms
+2026-08-04 15:39:15,864 [INFO] RRF: 40 candidate vào (2 ranker, 36 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.10ms
+2026-08-04 15:39:30,858 [INFO] RRF: 40 candidate vào (2 ranker, 36 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.10ms
+2026-08-04 15:39:44,225 [INFO] RRF: 25 candidate vào (2 ranker, 25 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.07ms
+2026-08-04 15:40:17,998 [INFO] RRF: 40 candidate vào (2 ranker, 34 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.13ms
+2026-08-04 15:40:34,828 [INFO] RRF: 40 candidate vào (2 ranker, 33 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.12ms
+2026-08-04 15:40:58,071 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.10ms
+2026-08-04 15:41:25,974 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.09ms
+2026-08-04 15:43:14,991 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:43:14,991 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,992 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,992 [INFO] RRF: 2 candidate vào (1 ranker, 2 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.13ms
+2026-08-04 15:43:14,992 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:43:14,992 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,993 [INFO] RRF: 10 candidate vào (1 ranker, 10 chunk duy nhất sau gộp) → 3 ra | k=60 | 0.37ms
+2026-08-04 15:43:14,994 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:43:14,994 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,994 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,994 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:43:14,994 [INFO] RRF: 3 candidate vào (1 ranker, 3 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.13ms
+2026-08-04 15:43:27,908 [INFO] RRF: 12 candidate vào (1 ranker, 12 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.05ms
+2026-08-04 15:43:33,275 [INFO] RRF: 9 candidate vào (2 ranker, 9 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.05ms
+2026-08-04 15:43:37,759 [INFO] RRF: 24 candidate vào (2 ranker, 21 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.06ms
+2026-08-04 15:43:37,784 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.07ms
+2026-08-04 15:43:38,317 [INFO] RRF: 40 candidate vào (2 ranker, 34 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.12ms
+2026-08-04 15:46:20,661 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:46:20,662 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,662 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,662 [INFO] RRF: 2 candidate vào (1 ranker, 2 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.14ms
+2026-08-04 15:46:20,663 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,663 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,664 [INFO] RRF: 10 candidate vào (1 ranker, 10 chunk duy nhất sau gộp) → 3 ra | k=60 | 0.40ms
+2026-08-04 15:46:20,665 [WARNING] ⚠ rerank(method='rrf') chỉ nhận được 1 list (candidates), không có ranked_lists — RRF trên 1 ranker chỉ giữ nguyên thứ tự gốc, không đem lại lợi ích hợp nhất.
+2026-08-04 15:46:20,665 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,665 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,665 [WARNING] ⚠ Candidate thiếu chunk_id/doc_id+chunk_index trong metadata — fallback sang md5(content) làm khóa gộp (sẽ không tra được embedding qua Chroma id).
+2026-08-04 15:46:20,665 [INFO] RRF: 3 candidate vào (1 ranker, 3 chunk duy nhất sau gộp) → 2 ra | k=60 | 0.14ms
+2026-08-04 15:46:26,346 [INFO] RRF: 12 candidate vào (1 ranker, 12 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.06ms
+2026-08-04 15:46:34,779 [INFO] RRF: 9 candidate vào (2 ranker, 9 chunk duy nhất sau gộp) → 4 ra | k=60 | 0.05ms
+2026-08-04 15:46:36,321 [INFO] RRF: 24 candidate vào (2 ranker, 21 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.08ms
+2026-08-04 15:46:36,350 [INFO] RRF: 24 candidate vào (2 ranker, 22 chunk duy nhất sau gộp) → 6 ra | k=60 | 0.09ms
+2026-08-04 15:46:36,881 [INFO] RRF: 40 candidate vào (2 ranker, 34 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.10ms
+2026-08-04 15:52:22,942 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.11ms
+2026-08-04 15:52:22,981 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.10ms
+2026-08-04 15:53:21,136 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.10ms
+2026-08-04 15:53:24,040 [INFO] RRF: 25 candidate vào (2 ranker, 25 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.07ms
+2026-08-04 15:54:43,098 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.14ms
+2026-08-04 15:54:44,704 [INFO] RRF: 25 candidate vào (2 ranker, 25 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.15ms
+2026-08-04 15:54:45,725 [INFO] RRF: 25 candidate vào (2 ranker, 25 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.09ms
+2026-08-04 15:55:30,814 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.11ms
+2026-08-04 15:55:32,716 [INFO] RRF: 25 candidate vào (2 ranker, 25 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.11ms
+2026-08-04 15:59:12,266 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.12ms
+2026-08-04 15:59:12,304 [INFO] RRF: 40 candidate vào (2 ranker, 37 chunk duy nhất sau gộp) → 10 ra | k=60 | 0.15ms
