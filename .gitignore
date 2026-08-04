@@ -25,3 +25,5 @@ pageindex_pdfs/
 # OS
 .DS_Store
 Thumbs.db
+logs
+prompt_*.md

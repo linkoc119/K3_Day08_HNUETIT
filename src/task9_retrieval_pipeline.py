@@ -1,122 +1,286 @@
 """
-Task 9 — Retrieval Pipeline Hoàn Chỉnh.
+Task 9 — Hybrid Retrieval Pipeline Module.
 
-Kết hợp semantic search + lexical search + reranking + PageIndex fallback
-thành một pipeline thống nhất.
+Kết hợp các phương pháp tìm kiếm:
+1. Semantic Search (Task 5 - ChromaDB + sentence-transformers/all-MiniLM-L6-v2)
+2. Lexical Search (Task 6 - BM25Okapi)
+3. Weighted Fusion (dung hợp kết quả weighted 0.7 * semantic + 0.3 * normalized_bm25)
+4. Reranking (Task 7 - Cross-Encoder Model)
+5. Fallback PageIndex Search (Task 8 - Vectorless RAG)
 
-Logic:
-    1. Chạy semantic_search + lexical_search song song
-    2. Merge kết quả (RRF hoặc weighted fusion)
-    3. Rerank
-    4. Nếu top result score < threshold → fallback sang PageIndex
-    5. Return top_k results
-
-⚠️ BẪY THƯỜNG GẶP — đọc kỹ trước khi code:
-    Nếu bạn dùng điểm RRF đã fuse (Task 7) để so với score_threshold, bạn sẽ gặp bug
-    thật: RRF max score luôn ≈ 1/(k+1) ≈ 0.0164 (k=60) BẤT KỂ nội dung có liên quan
-    hay không. Nếu đặt threshold thấp (như 0.005) để "hợp" với thang điểm RRF, thực
-    chất KHÔNG câu hỏi nào đủ thấp để trigger fallback nữa — kể cả query hoàn toàn vô
-    nghĩa vẫn trả về kết quả "hybrid" (rác) thay vì fallback đúng như thiết kế.
-
-    Cách sửa đúng: giữ điểm cosine similarity GỐC của semantic_search (trước khi qua
-    RRF) làm căn cứ quyết định fallback, tách biệt khỏi điểm RRF dùng để sắp xếp kết
-    quả cuối cùng. Calibrate threshold bằng cách tự đo: chạy vài câu hỏi chắc chắn
-    liên quan và vài câu chắc chắn lạc đề/rác qua semantic_search, xem khoảng cách
-    điểm số giữa hai nhóm rồi chọn ngưỡng nằm giữa.
+QUYẾT ĐỊNH FALLBACK:
+- Pipeline sử dụng điểm Cosine Similarity gốc lớn nhất từ Semantic Search (Task 5) để so sánh với score_threshold.
+- LÝ DO KHÔNG SỬ DỤNG RRF ĐỂ QUYẾT ĐỊNH FALLBACK:
+  Điểm RRF (Reciprocal Rank Fusion) chỉ phản ánh thứ hạng tương đối giữa các danh sách kết quả,
+  chứa thông tin thứ tự chứ không phản ánh độ tương đồng tuyệt đối (absolute relevance score) của tài liệu.
+  Với công thức RRF: RRF(d) = Σ 1 / (k + rank) với k = 60, điểm cao nhất của phần tử xếp thứ nhất luôn xấp xỉ
+  1 / (60 + 1) ≈ 0.0164, bất kể tài liệu đó có thực sự liên quan đến câu hỏi hay không.
+  Do đó, điểm RRF hoàn toàn không phù hợp để so sánh với một ngưỡng cố định (như score_threshold = 0.30).
+  Thay vào đó, điểm Cosine Similarity từ Semantic Search nằm trong khoảng [0, 1] phản ánh trực tiếp
+  mức độ tương đồng ngữ nghĩa thực tế.
 """
 
-from .task5_semantic_search import semantic_search
-from .task6_lexical_search import lexical_search
-from .task7_reranking import rerank, rerank_rrf
-from .task8_pageindex_vectorless import pageindex_search
+import logging
+import sys
+from pathlib import Path
+from typing import Any, Dict, List
+
+from src.task5_semantic_search import semantic_search
+from src.task6_lexical_search import lexical_search
+from src.reranker import rerank
+from src.task8_pageindex import pageindex_search
+
+# Logger Configuration
+BASE_DIR = Path(__file__).parent.parent
+LOG_DIR = BASE_DIR / "logs"
+LOG_FILE = LOG_DIR / "app.log"
+
+LOG_DIR.mkdir(parents=True, exist_ok=True)
+logger = logging.getLogger("retrieval_pipeline")
+logger.setLevel(logging.INFO)
+
+if not logger.handlers:
+    c_handler = logging.StreamHandler(sys.stdout)
+    c_handler.setLevel(logging.INFO)
+    c_format = logging.Formatter("%(asctime)s - %(levelname)s - %(message)s")
+    c_handler.setFormatter(c_format)
+    logger.addHandler(c_handler)
+
+    f_handler = logging.FileHandler(LOG_FILE, encoding="utf-8")
+    f_handler.setLevel(logging.INFO)
+    f_format = logging.Formatter("%(asctime)s - %(levelname)s - %(message)s")
+    f_handler.setFormatter(f_format)
+    logger.addHandler(f_handler)
 
 
-# =============================================================================
-# CONFIGURATION
-# =============================================================================
+def semantic_stage(query: str, top_k: int = 20) -> List[Dict[str, Any]]:
+    """Thực thi giai đoạn Semantic Search sử dụng ChromaDB vector store.
 
-# TODO: Calibrate threshold này bằng cách tự đo điểm cosine của semantic_search
-# cho câu hỏi liên quan vs câu hỏi lạc đề (xem ghi chú ở trên) — ĐỪNG copy nguyên
-# giá trị mẫu, mỗi corpus/embedding model sẽ cho khoảng điểm khác nhau.
-SCORE_THRESHOLD = 0.3   # Nếu best score (cosine gốc) < threshold → fallback PageIndex
-DEFAULT_TOP_K = 5
-RERANK_METHOD = "rrf"  # "cross_encoder" | "mmr" | "rrf"
+    Args:
+        query: Câu truy vấn của người dùng.
+        top_k: Số lượng tài liệu tối đa cần lấy.
+
+    Returns:
+        List[Dict[str, Any]]: Danh sách các candidate thu được từ Semantic Search.
+    """
+    try:
+        results = semantic_search(query=query, top_k=top_k)
+        for r in results:
+            r["retrieval_type"] = "semantic"
+        return results
+    except Exception as e:
+        logger.error(f"Lỗi khi thực hiện Semantic Search: {e}")
+        return []
+
+
+def lexical_stage(query: str, top_k: int = 20) -> List[Dict[str, Any]]:
+    """Thực thi giai đoạn Lexical Search sử dụng BM25Okapi index.
+
+    Args:
+        query: Câu truy vấn của người dùng.
+        top_k: Số lượng tài liệu tối đa cần lấy.
+
+    Returns:
+        List[Dict[str, Any]]: Danh sách các candidate thu được từ Lexical Search.
+    """
+    try:
+        results = lexical_search(query=query, top_k=top_k)
+        for r in results:
+            r["retrieval_type"] = "lexical"
+        return results
+    except Exception as e:
+        logger.error(f"Lỗi khi thực hiện Lexical Search: {e}")
+        return []
+
+
+def merge_results(
+    semantic_res: List[Dict[str, Any]],
+    lexical_res: List[Dict[str, Any]],
+    top_k: int = 20,
+) -> List[Dict[str, Any]]:
+    """Merge và dung hợp kết quả tìm kiếm bằng thuật toán Weighted Fusion.
+
+    Công thức:
+        final_score = 0.7 * semantic_score + 0.3 * normalized_bm25
+
+    GIẢI THÍCH TRỌNG SỐ FUSION:
+    - Semantic Retrieval (trọng số 0.7) mang nhiều thông tin ngữ nghĩa tổng thể (semantic context & intent),
+      giúp tìm được các đoạn văn cùng ý nghĩa dù không dùng chung từ khóa.
+    - BM25 Retrieval (trọng số 0.3) tăng cường recall cho các từ khóa chính xác (exact match keywords,
+      mã môn học, tên riêng, thuật ngữ chuyên ngành).
+
+    Args:
+        semantic_res: Kết quả từ Semantic Search.
+        lexical_res: Kết quả từ Lexical Search.
+        top_k: Số lượng tài liệu tối đa sau khi dung hợp.
+
+    Returns:
+        List[Dict[str, Any]]: Danh sách candidates hợp nhất đã được tính lại score.
+    """
+    merged_map: Dict[str, Dict[str, Any]] = {}
+
+    # Chuẩn hóa BM25 score về đoạn [0, 1]
+    max_bm25 = max([r.get("score", 0.0) for r in lexical_res], default=1.0)
+    if max_bm25 <= 0:
+        max_bm25 = 1.0
+
+    # Xử lý kết quả Semantic (weight = 0.7)
+    for r in semantic_res:
+        content_key = r.get("content", "").strip()
+        if not content_key:
+            continue
+        
+        sem_score = float(r.get("score", 0.0))
+        item = r.copy()
+        item["semantic_score"] = sem_score
+        item["lexical_score"] = 0.0
+        item["score"] = round(0.7 * sem_score, 4)
+        merged_map[content_key] = item
+
+    # Xử lý kết quả BM25 Lexical (weight = 0.3)
+    for r in lexical_res:
+        content_key = r.get("content", "").strip()
+        if not content_key:
+            continue
+        
+        bm25_score = float(r.get("score", 0.0))
+        norm_bm25 = bm25_score / max_bm25
+
+        if content_key in merged_map:
+            merged_map[content_key]["lexical_score"] = bm25_score
+            current_sem = merged_map[content_key]["semantic_score"]
+            merged_map[content_key]["score"] = round(0.7 * current_sem + 0.3 * norm_bm25, 4)
+        else:
+            item = r.copy()
+            item["semantic_score"] = 0.0
+            item["lexical_score"] = bm25_score
+            item["score"] = round(0.3 * norm_bm25, 4)
+            merged_map[content_key] = item
+
+    fused_list = list(merged_map.values())
+    fused_list.sort(key=lambda x: x["score"], reverse=True)
+    return fused_list[:top_k]
+
+
+def rerank_results(
+    query: str, candidates: List[Dict[str, Any]], top_k: int = 5
+) -> List[Dict[str, Any]]:
+    """Rerank các candidate thu được bằng mô hình Cross-Encoder.
+
+    Args:
+        query: Câu truy vấn của người dùng.
+        candidates: Danh sách candidate cần re-score.
+        top_k: Số lượng kết quả tốt nhất cần chọn.
+
+    Returns:
+        List[Dict[str, Any]]: Kết quả sau khi rerank.
+    """
+    if not candidates:
+        return []
+    return rerank(query=query, candidates=candidates, top_k=top_k)
+
+
+def fallback_pageindex(query: str, top_k: int = 5) -> List[Dict[str, Any]]:
+    """Giai đoạn Fallback sang PageIndex Vectorless Search khi thông tin ngữ nghĩa quá thấp.
+
+    Args:
+        query: Câu truy vấn của người dùng.
+        top_k: Số lượng tài liệu cần lấy.
+
+    Returns:
+        List[Dict[str, Any]]: Kết quả tìm kiếm từ PageIndex.
+    """
+    logger.info("Using PageIndex...")
+    return pageindex_search(query=query, top_k=top_k)
 
 
 def retrieve(
     query: str,
-    top_k: int = DEFAULT_TOP_K,
-    score_threshold: float = SCORE_THRESHOLD,
-    use_reranking: bool = True,
-) -> list[dict]:
-    """
-    Retrieval pipeline hoàn chỉnh với fallback logic.
+    top_k: int = 5,
+    score_threshold: float = 0.30,
+) -> List[Dict[str, Any]]:
+    """Thực thi pipeline tìm kiếm Hybrid RAG hoàn chỉnh.
 
-    Pipeline:
-        Query
-          ├→ Semantic Search → dense_results (giữ điểm cosine gốc)
-          ├→ Lexical Search  → sparse_results
-          │
-          ├→ Merge (RRF) → merged_results
-          ├→ Rerank → reranked_results
-          │
-          └→ If dense_results[0]["score"] < threshold:
-                └→ PageIndex Vectorless → fallback_results
+    Luồng xử lý:
+    1. Chạy Semantic Search (Task 5)
+    2. Chạy Lexical Search (Task 6)
+    3. Merge kết quả bằng Weighted Fusion (0.7 * Semantic + 0.3 * BM25)
+    4. Rerank bằng mô hình Cross-Encoder (Task 7)
+    5. Kiểm tra điểm Cosine Similarity lớn nhất từ Semantic Search:
+       - Nếu top_semantic_similarity < score_threshold -> Kích hoạt Fallback sang PageIndex (Task 8)
+       - Ngược lại -> Trả về kết quả sau Weighted Fusion + Reranking
 
     Args:
-        query: Câu truy vấn
-        top_k: Số lượng kết quả cuối cùng
-        score_threshold: Ngưỡng điểm cosine gốc tối thiểu (KHÔNG phải điểm RRF)
-        use_reranking: Có áp dụng reranking hay không
+        query: Câu truy vấn của người dùng.
+        top_k: Số lượng chunks kết quả cuối cùng cần trả về.
+        score_threshold: Ngưỡng điểm Cosine Similarity tối thiểu để xem là tìm thấy context phù hợp.
 
     Returns:
-        List of {
-            'content': str,
-            'score': float,
-            'metadata': dict,
-            'source': str  # 'hybrid' hoặc 'pageindex'
-        }
+        List[Dict[str, Any]]: Danh sách các chunks kết quả hoàn chỉnh có trường 'source': 'hybrid' hoặc 'pageindex'.
     """
-    # TODO: Implement full retrieval pipeline
-    #
-    # Step 1: Song song chạy semantic + lexical
-    # dense_results = semantic_search(query, top_k=top_k * 2)
-    # sparse_results = lexical_search(query, top_k=top_k * 2)
-    #
-    # Step 2: Merge bằng RRF
-    # merged = rerank_rrf([dense_results, sparse_results], top_k=top_k * 2)
-    # for item in merged:
-    #     item["source"] = "hybrid"
-    #
-    # Step 3: Rerank
-    # if use_reranking and merged:
-    #     final_results = rerank(query, merged, top_k=top_k, method=RERANK_METHOD)
-    # else:
-    #     final_results = merged[:top_k]
-    #
-    # Step 4: Check threshold DÙNG ĐIỂM COSINE GỐC (dense_results), KHÔNG PHẢI RRF
-    # best_score = dense_results[0]["score"] if dense_results else 0.0
-    # if best_score < score_threshold:
-    #     print(f"  ⚠ Semantic best score ({best_score:.3f}) < threshold ({score_threshold})")
-    #     fallback = pageindex_search(query, top_k=top_k)
-    #     if fallback:
-    #         return fallback
-    #
-    # return final_results[:top_k]
-    raise NotImplementedError("Implement retrieve")
+    logger.info(f"=== KHỞI CHẠY RETRIEVAL PIPELINE ===")
+    logger.info(f"Query: '{query}' | top_k: {top_k} | score_threshold: {score_threshold}")
+
+    # Step 1: Semantic Search
+    sem_results = semantic_stage(query=query, top_k=20)
+    logger.info(f"Semantic Search: {len(sem_results)} results")
+
+    # Step 2: Lexical Search
+    lex_results = lexical_stage(query=query, top_k=20)
+    logger.info(f"Lexical Search: {len(lex_results)} results")
+
+    # Lấy điểm Cosine Similarity tuyệt đối lớn nhất từ Semantic Search làm tiêu chí Fallback
+    top_semantic_similarity = (
+        max([r.get("score", 0.0) for r in sem_results], default=0.0)
+        if sem_results else 0.0
+    )
+    logger.info(f"Top semantic similarity: {top_semantic_similarity:.4f}")
+
+    # Step 3: Weighted Fusion
+    fusion_results = merge_results(sem_results, lex_results, top_k=20)
+    logger.info(f"Fusion: {len(fusion_results)} results")
+
+    # Step 4: Reranking
+    reranked_results = rerank_results(query=query, candidates=fusion_results, top_k=top_k)
+    logger.info(f"Reranking: {len(reranked_results)} results")
+
+    # Đánh dấu nguồn gốc của kết quả hybrid
+    for r in reranked_results:
+        r["source"] = "hybrid"
+
+    # Step 5: Check threshold & Fallback logic
+    if top_semantic_similarity < score_threshold:
+        logger.info(f"Fallback triggered: True")
+        pageindex_results = fallback_pageindex(query=query, top_k=top_k)
+        
+        if pageindex_results:
+            return pageindex_results
+        
+        # Nếu PageIndex không có kết quả, giữ lại kết quả reranked nếu có
+        logger.warning("PageIndex không trả về kết quả. Sử dụng kết quả reranked tốt nhất làm fallback.")
+        return reranked_results
+    else:
+        logger.info(f"Fallback triggered: False")
+        return reranked_results
 
 
-if __name__ == "__main__":
+def main() -> None:
+    """Hàm demo thử nghiệm cho Retrieval Pipeline."""
     test_queries = [
-        "What is the tuition fee at RMIT Vietnam?",
-        "How do I book a library study room?",
-        "What scholarships are available for international students?",
-        "xyzabc123nonsense",  # Query không có kết quả → test fallback
+        "What are the tuition fee payment methods at RMIT?",
+        "xyzabc123nonsensequery_for_fallback_test",
     ]
 
     for q in test_queries:
-        print(f"\nQuery: {q}")
-        print("-" * 60)
-        results = retrieve(q, top_k=3)
-        for i, r in enumerate(results, 1):
-            print(f"  {i}. [{r['score']:.3f}] [{r['source']}] {r['content'][:80]}...")
+        print(f"\n==========================================")
+        print(f"TRUY VẤN: {q}")
+        print(f"==========================================")
+        res = retrieve(query=q, top_k=3, score_threshold=0.30)
+        for i, item in enumerate(res, 1):
+            source = item.get("source", "unknown")
+            score = item.get("rerank_score", item.get("score", 0.0))
+            print(f"{i}. [{source.upper()} | Score: {score}] {item.get('content', '')[:100]}...")
+
+
+if __name__ == "__main__":
+    main()
