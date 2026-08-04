@@ -1,0 +1,10 @@
+doc_id,file_name,source_path,output_path,category,source_format,char_count,word_count,status,error_message,converted_at
+accommodation-services-rmit,accommodation-services-rmit.md,data/landing/legal/accommodation-services-rmit.pdf,data/standardized/legal/accommodation-services-rmit.md,legal,pdf,5636,927,skipped,,2026-08-04T04:14:56Z
+course-registration-guide-rmit,course-registration-guide-rmit.md,data/landing/legal/course-registration-guide-rmit.pdf,data/standardized/legal/course-registration-guide-rmit.md,legal,pdf,3488,520,skipped,,2026-08-04T04:14:56Z
+scholarship-terms-and-conditions-rmit,scholarship-terms-and-conditions-rmit.md,data/landing/legal/scholarship-terms-and-conditions-rmit.pdf,data/standardized/legal/scholarship-terms-and-conditions-rmit.md,legal,pdf,8901,1327,skipped,,2026-08-04T04:14:56Z
+tuition-fees-rmit,tuition-fees-rmit.md,data/landing/legal/tuition-fees-rmit.pdf,data/standardized/legal/tuition-fees-rmit.md,legal,pdf,173723,29229,skipped,,2026-08-04T04:14:56Z
+campus-events-rmit,campus-events-rmit.md,data/landing/news/campus-events-rmit.json,data/standardized/news/campus-events-rmit.md,news,json-passthrough,23022,1775,skipped,,2026-08-04T04:14:56Z
+course-registration-notice-rmit,course-registration-notice-rmit.md,data/landing/news/course-registration-notice-rmit.json,data/standardized/news/course-registration-notice-rmit.md,news,json-passthrough,33142,1913,skipped,,2026-08-04T04:14:56Z
+library-services-rmit,library-services-rmit.md,data/landing/news/library-services-rmit.json,data/standardized/news/library-services-rmit.md,news,json-passthrough,23357,1747,skipped,,2026-08-04T04:14:56Z
+scholarship-announcement-rmit,scholarship-announcement-rmit.md,data/landing/news/scholarship-announcement-rmit.json,data/standardized/news/scholarship-announcement-rmit.md,news,json-passthrough,21941,1482,skipped,,2026-08-04T04:14:56Z
+student-support-rmit,student-support-rmit.md,data/landing/news/student-support-rmit.json,data/standardized/news/student-support-rmit.md,news,json-passthrough,19649,1345,skipped,,2026-08-04T04:14:56Z

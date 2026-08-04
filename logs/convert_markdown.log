@@ -1,0 +1,39 @@
+2026-08-04 11:14:17,690 [INFO] Converting: accommodation-services-rmit.pdf
+2026-08-04 11:14:17,936 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/legal/accommodation-services-rmit.md
+2026-08-04 11:14:17,937 [INFO] Converting: course-registration-guide-rmit.pdf
+2026-08-04 11:14:18,029 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/legal/course-registration-guide-rmit.md
+2026-08-04 11:14:18,029 [INFO] Converting: scholarship-terms-and-conditions-rmit.pdf
+2026-08-04 11:14:18,417 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/legal/scholarship-terms-and-conditions-rmit.md
+2026-08-04 11:14:18,418 [INFO] Converting: tuition-fees-rmit.pdf
+2026-08-04 11:14:22,432 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/legal/tuition-fees-rmit.md
+2026-08-04 11:14:22,434 [INFO] Converting: campus-events-rmit.json
+2026-08-04 11:14:22,434 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/news/campus-events-rmit.md
+2026-08-04 11:14:22,435 [INFO] Converting: course-registration-notice-rmit.json
+2026-08-04 11:14:22,435 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/news/course-registration-notice-rmit.md
+2026-08-04 11:14:22,435 [INFO] Converting: library-services-rmit.json
+2026-08-04 11:14:22,435 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/news/library-services-rmit.md
+2026-08-04 11:14:22,436 [INFO] Converting: scholarship-announcement-rmit.json
+2026-08-04 11:14:22,436 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/news/scholarship-announcement-rmit.md
+2026-08-04 11:14:22,436 [INFO] Converting: student-support-rmit.json
+2026-08-04 11:14:22,436 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/standardized/news/student-support-rmit.md
+2026-08-04 11:14:22,437 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/standardized/_manifest.csv (9 dòng)
+2026-08-04 11:14:41,289 [INFO]   SKIP (up-to-date): accommodation-services-rmit.pdf
+2026-08-04 11:14:41,289 [INFO]   SKIP (up-to-date): course-registration-guide-rmit.pdf
+2026-08-04 11:14:41,290 [INFO]   SKIP (up-to-date): scholarship-terms-and-conditions-rmit.pdf
+2026-08-04 11:14:41,290 [INFO]   SKIP (up-to-date): tuition-fees-rmit.pdf
+2026-08-04 11:14:41,293 [INFO]   SKIP (up-to-date): campus-events-rmit.json
+2026-08-04 11:14:41,293 [INFO]   SKIP (up-to-date): course-registration-notice-rmit.json
+2026-08-04 11:14:41,293 [INFO]   SKIP (up-to-date): library-services-rmit.json
+2026-08-04 11:14:41,293 [INFO]   SKIP (up-to-date): scholarship-announcement-rmit.json
+2026-08-04 11:14:41,294 [INFO]   SKIP (up-to-date): student-support-rmit.json
+2026-08-04 11:14:41,294 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/standardized/_manifest.csv (9 dòng)
+2026-08-04 11:14:56,654 [INFO]   SKIP (up-to-date): accommodation-services-rmit.pdf
+2026-08-04 11:14:56,654 [INFO]   SKIP (up-to-date): course-registration-guide-rmit.pdf
+2026-08-04 11:14:56,655 [INFO]   SKIP (up-to-date): scholarship-terms-and-conditions-rmit.pdf
+2026-08-04 11:14:56,655 [INFO]   SKIP (up-to-date): tuition-fees-rmit.pdf
+2026-08-04 11:14:56,657 [INFO]   SKIP (up-to-date): campus-events-rmit.json
+2026-08-04 11:14:56,657 [INFO]   SKIP (up-to-date): course-registration-notice-rmit.json
+2026-08-04 11:14:56,657 [INFO]   SKIP (up-to-date): library-services-rmit.json
+2026-08-04 11:14:56,658 [INFO]   SKIP (up-to-date): scholarship-announcement-rmit.json
+2026-08-04 11:14:56,658 [INFO]   SKIP (up-to-date): student-support-rmit.json
+2026-08-04 11:14:56,658 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/standardized/_manifest.csv (9 dòng)

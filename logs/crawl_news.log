@@ -1,0 +1,127 @@
+2026-08-04 10:46:30,716 [INFO] [1/5] Crawling: https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 10:46:34,298 [ERROR] ✗ Crawl thất bại https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students: BrowserType.launch: Executable doesn't exist at /home/long/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-08-04 10:46:34,299 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/library-services-rmit.json
+2026-08-04 10:46:36,301 [INFO] [2/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 10:46:39,878 [ERROR] ✗ Crawl thất bại https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study: BrowserType.launch: Executable doesn't exist at /home/long/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-08-04 10:46:39,879 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/student-support-rmit.json
+2026-08-04 10:46:41,880 [INFO] [3/5] Crawling: https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 10:46:45,485 [ERROR] ✗ Crawl thất bại https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd: BrowserType.launch: Executable doesn't exist at /home/long/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-08-04 10:46:45,486 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/scholarship-announcement-rmit.json
+2026-08-04 10:46:47,488 [INFO] [4/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 10:46:51,048 [ERROR] ✗ Crawl thất bại https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam: BrowserType.launch: Executable doesn't exist at /home/long/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-08-04 10:46:51,048 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/campus-events-rmit.json
+2026-08-04 10:46:53,050 [INFO] [5/5] Crawling: https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 10:46:56,617 [ERROR] ✗ Crawl thất bại https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar: BrowserType.launch: Executable doesn't exist at /home/long/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-08-04 10:46:56,617 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/course-registration-notice-rmit.json
+2026-08-04 10:46:58,619 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/landing/news/_manifest.json (5 dòng)
+2026-08-04 10:46:58,620 [INFO] Hoàn tất trong 27.9s
+2026-08-04 10:49:39,938 [INFO] [1/5] Crawling: https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 10:49:46,659 [INFO] ✓ Crawl OK (1752 từ): https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 10:49:46,661 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/library-services-rmit.json
+2026-08-04 10:49:48,663 [INFO] [2/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 10:49:53,539 [INFO] ✓ Crawl OK (1350 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 10:49:53,539 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/student-support-rmit.json
+2026-08-04 10:49:55,541 [INFO] [3/5] Crawling: https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 10:50:00,820 [INFO] ✓ Crawl OK (1487 từ): https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 10:50:00,820 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/scholarship-announcement-rmit.json
+2026-08-04 10:50:02,822 [INFO] [4/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 10:50:19,436 [INFO] ✓ Crawl OK (1776 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 10:50:19,437 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/campus-events-rmit.json
+2026-08-04 10:50:21,439 [INFO] [5/5] Crawling: https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 10:50:26,713 [INFO] ✓ Crawl OK (1923 từ): https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 10:50:26,714 [INFO]   ✓ Saved: /home/long/project/K3_Day08_HNUETIT/data/landing/news/course-registration-notice-rmit.json
+2026-08-04 10:50:28,716 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/landing/news/_manifest.json (5 dòng)
+2026-08-04 10:50:28,717 [INFO] Hoàn tất trong 48.8s
+2026-08-04 10:51:05,133 [INFO] [1/5] Crawling: https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 10:51:27,085 [INFO] ✓ Crawl OK (1752 từ): https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 10:51:27,085 [INFO]   SKIP (không đổi): library-services-rmit.json
+2026-08-04 10:51:29,087 [INFO] [2/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 10:51:41,826 [INFO] ✓ Crawl OK (1350 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 10:51:41,826 [INFO]   SKIP (không đổi): student-support-rmit.json
+2026-08-04 10:51:43,828 [INFO] [3/5] Crawling: https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 10:51:54,853 [INFO] ✓ Crawl OK (1487 từ): https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 10:51:54,853 [INFO]   SKIP (không đổi): scholarship-announcement-rmit.json
+2026-08-04 10:51:56,855 [INFO] [4/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 10:52:02,381 [INFO] ✓ Crawl OK (1776 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 10:52:02,382 [INFO]   SKIP (không đổi): campus-events-rmit.json
+2026-08-04 10:52:04,383 [INFO] [5/5] Crawling: https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 10:52:13,028 [INFO] ✓ Crawl OK (1923 từ): https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 10:52:13,028 [INFO]   SKIP (không đổi): course-registration-notice-rmit.json
+2026-08-04 10:52:15,030 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/landing/news/_manifest.json (5 dòng)
+2026-08-04 10:52:15,031 [INFO] Hoàn tất trong 69.9s
+2026-08-04 10:55:54,536 [INFO] [1/5] Crawling: https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 10:56:03,080 [INFO] ✓ Crawl OK (1752 từ): https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 10:56:03,081 [INFO]   SKIP (không đổi): library-services-rmit.json
+2026-08-04 10:56:05,083 [INFO] [2/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 10:56:20,627 [INFO] ✓ Crawl OK (1350 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 10:56:20,627 [INFO]   SKIP (không đổi): student-support-rmit.json
+2026-08-04 10:56:22,629 [INFO] [3/5] Crawling: https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 10:56:33,925 [INFO] ✓ Crawl OK (1487 từ): https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 10:56:33,925 [INFO]   SKIP (không đổi): scholarship-announcement-rmit.json
+2026-08-04 10:56:35,928 [INFO] [4/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 10:56:48,333 [INFO] ✓ Crawl OK (1776 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 10:56:48,333 [INFO]   SKIP (không đổi): campus-events-rmit.json
+2026-08-04 10:56:50,335 [INFO] [5/5] Crawling: https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 10:56:59,703 [INFO] ✓ Crawl OK (1923 từ): https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 10:56:59,704 [INFO]   SKIP (không đổi): course-registration-notice-rmit.json
+2026-08-04 10:57:01,705 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/landing/news/_manifest.csv (5 dòng)
+2026-08-04 10:57:01,706 [INFO] Hoàn tất trong 67.2s
+2026-08-04 10:58:36,851 [INFO] ✓ Crawl OK (906 từ): https://www.rmit.edu.vn/this-page-does-not-exist-xyz123
+2026-08-04 11:02:08,149 [WARNING] ⚠ HTTP 404 (trang lỗi, không phải nội dung thật): https://www.rmit.edu.vn/this-page-does-not-exist-xyz123
+2026-08-04 11:02:29,500 [INFO] [1/5] Crawling: https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 11:02:39,994 [INFO] ✓ Crawl OK (1752 từ): https://www.rmit.edu.vn/news/all-news/2023/mar/promoting-library-services-in-the-digital-era-among-students
+2026-08-04 11:02:39,994 [INFO]   SKIP (không đổi): library-services-rmit.json
+2026-08-04 11:02:41,996 [INFO] [2/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 11:03:00,055 [INFO] ✓ Crawl OK (1350 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/discover-val-latest-updates-for-study
+2026-08-04 11:03:00,055 [INFO]   SKIP (không đổi): student-support-rmit.json
+2026-08-04 11:03:02,057 [INFO] [3/5] Crawling: https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 11:03:17,494 [INFO] ✓ Crawl OK (1487 từ): https://www.rmit.edu.vn/news/all-news/2026/jan/rmit-vietnam-announces-record-2026-scholarships-worth-more-than-200-billion-vnd
+2026-08-04 11:03:17,494 [INFO]   SKIP (không đổi): scholarship-announcement-rmit.json
+2026-08-04 11:03:19,496 [INFO] [4/5] Crawling: https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 11:03:41,318 [INFO] ✓ Crawl OK (1776 từ): https://www.rmit.edu.vn/students/student-news-and-events/student-news/2026/impact-beyond-horizon-international-students-volunteer-vietnam
+2026-08-04 11:03:41,318 [INFO]   SKIP (không đổi): campus-events-rmit.json
+2026-08-04 11:03:43,321 [INFO] [5/5] Crawling: https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 11:04:00,112 [INFO] ✓ Crawl OK (1923 từ): https://www.rmit.edu.vn/students/my-studies/important-dates-and-academic-calendar
+2026-08-04 11:04:00,112 [INFO]   SKIP (không đổi): course-registration-notice-rmit.json
+2026-08-04 11:04:02,114 [INFO] ✓ Đã ghi manifest: /home/long/project/K3_Day08_HNUETIT/data/landing/news/_manifest.csv (5 dòng)
+2026-08-04 11:04:02,115 [INFO] Hoàn tất trong 92.6s
