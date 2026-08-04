@@ -14,7 +14,7 @@ Chunking options (langchain-text-splitters):
 
 Embedding model options:
     - sentence-transformers/all-MiniLM-L6-v2 (384 dim, nhẹ)
-    - BAAI/bge-m3 (1024 dim, multilingual, tốt cho cả tiếng Việt lẫn tiếng Anh)
+    - AITeamVN/Vietnamese_Embedding (1024 dim, tối ưu truy xuất tiếng Việt)
     - OpenAI text-embedding-3-small (1536 dim, API)
 
 Vector store options:
@@ -70,7 +70,7 @@ CHUNKING_METHOD = "recursive"  # "recursive" | "markdown_header" | "semantic"
 # bge-m3: multilingual, xử lý tốt cả tiếng Việt lẫn tiếng Anh — corpus của ta
 # song ngữ (PDF có cả 2 thứ tiếng, news tiếng Anh) nên cần 1 embedding space
 # chung thay vì 2 model riêng cho từng ngôn ngữ.
-EMBEDDING_MODEL = "BAAI/bge-m3"
+EMBEDDING_MODEL = "AITeamVN/Vietnamese_Embedding"
 EMBEDDING_DIM = 1024
 
 # ChromaDB: local persistent, không cần Docker, truy vấn cosine trong vài
@@ -85,6 +85,7 @@ INDEX_BATCH_SIZE = 100
 ROLE_SKEW_WARNING_PCT = 90
 
 FRONT_MATTER_RE = re.compile(r"^---\n(.*?)\n---\n(.*)$", re.DOTALL)
+MARKDOWN_LINK_RE = re.compile(r"!?\[[^\]]*\]\([^\)]*\)")
 
 # Bảng ánh xạ vai trò (corpus là tài liệu đại học, không phải sàn TMĐT):
 #   buyer  → người SỬ DỤNG dịch vụ: sinh viên, ứng viên, phụ huynh
@@ -127,13 +128,42 @@ logger = _setup_logger()
 _embedding_model: SentenceTransformer | None = None
 
 
-def _get_embedding_model() -> SentenceTransformer:
-    """Singleton loader — chỉ load bge-m3 (~2.2GB weights) một lần cho cả embed_chunks() và validate_index()."""
+def get_embedding_model() -> SentenceTransformer:
+    """Singleton loader — chỉ load AITeamVN/Vietnamese_Embedding một lần."""
     global _embedding_model
     if _embedding_model is None:
-        logger.info("⏳ Đang tải embedding model bge-m3 (~2.2GB nếu chưa cache, có thể mất vài phút)...")
-        _embedding_model = SentenceTransformer(EMBEDDING_MODEL)
+        logger.info("⏳ Đang tải AITeamVN/Vietnamese_Embedding từ cache cục bộ...")
+        _embedding_model = SentenceTransformer(EMBEDDING_MODEL, local_files_only=True)
+        _embedding_model.max_seq_length = 2048
     return _embedding_model
+
+
+_get_embedding_model = get_embedding_model
+
+
+def get_collection():
+    """Return the persistent Chroma collection shared by indexing and search."""
+    CHROMA_DIR.mkdir(parents=True, exist_ok=True)
+    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+    return client.get_or_create_collection(
+        name=COLLECTION_NAME, metadata={"hnsw:space": "cosine"}
+    )
+
+
+def is_navigation_chunk(text: str) -> bool:
+    """Drop link-heavy menus, footers and related-news blocks from crawled pages."""
+    lowered = text.casefold()
+    links = MARKDOWN_LINK_RE.findall(text)
+    link_chars = sum(len(link) for link in links)
+    social_hits = sum(
+        domain in lowered
+        for domain in ("facebook.com", "instagram.com", "linkedin.com", "youtube.com", "threads.net")
+    )
+    return (
+        lowered.count("arrow icon") >= 2
+        or social_hits >= 3
+        or (len(links) >= 4 and link_chars / max(len(text), 1) >= 0.30)
+    )
 
 
 def sanitize_metadata(metadata: dict[str, Any]) -> dict[str, str | int | float | bool]:
@@ -272,7 +302,7 @@ def chunk_documents(documents: list[dict[str, Any]]) -> list[dict[str, Any]]:
         n_total = len(splits)
         for i, chunk_text in enumerate(splits):
             char_count = len(chunk_text)
-            if char_count < MIN_CHUNK_CHARS:
+            if char_count < MIN_CHUNK_CHARS or is_navigation_chunk(chunk_text):
                 continue
 
             role, confidence = classify_customer_role(chunk_text, doc["metadata"])

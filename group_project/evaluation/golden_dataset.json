@@ -1,17 +1,77 @@
 [
   {
-    "question": "Học phí hàng năm của chương trình Business tại RMIT Vietnam là bao nhiêu?",
-    "expected_answer": "Khoảng 375.840.000 VND mỗi năm (tùy chương trình cụ thể).",
-    "expected_context": "Trang Tuition Fees, mục Undergraduate Programs"
+    "question": "Chương trình học bổng RMIT Việt Nam năm 2026 có bao nhiêu suất và tổng giá trị bao nhiêu?",
+    "expected_answer": "RMIT Việt Nam công bố 174 suất học bổng nghiên cứu và thành tích, tổng giá trị hơn 200 tỷ đồng.",
+    "expected_sources": ["scholarship-announcement-rmit.md"]
   },
   {
-    "question": "Học phí được thanh toán theo hình thức nào?",
-    "expected_answer": "Thanh toán theo từng học kỳ, tính theo từng môn học đã đăng ký.",
-    "expected_context": "Trang Tuition Fees, mục Payment Structure"
+    "question": "Học bổng Vice-Chancellor’s Scholars năm 2026 hỗ trợ mức học phí nào?",
+    "expected_answer": "Ứng viên trúng tuyển được hỗ trợ 100% học phí cho chương trình đại học.",
+    "expected_sources": ["scholarship-announcement-rmit.md"]
   },
   {
-    "question": "Trường có cung cấp ký túc xá trong khuôn viên không?",
-    "expected_answer": "Không — trường không cung cấp chỗ ở trong khuôn viên, nhưng có đội ngũ hỗ trợ sinh viên tìm chỗ ở gần trường.",
-    "expected_context": "Trang Accommodation Services"
+    "question": "Các học bổng bán phần của RMIT Việt Nam năm 2026 chi trả bao nhiêu phần trăm học phí?",
+    "expected_answer": "Các học bổng bán phần chi trả từ 25% đến 50% học phí.",
+    "expected_sources": ["scholarship-announcement-rmit.md"]
+  },
+  {
+    "question": "Từ năm 2000 RMIT Việt Nam đã trao bao nhiêu học bổng và đầu tư bao nhiêu?",
+    "expected_answer": "RMIT Việt Nam đã trao hơn 1.900 học bổng với tổng đầu tư vượt 613 tỷ đồng.",
+    "expected_sources": ["scholarship-announcement-rmit.md"]
+  },
+  {
+    "question": "Hạn thêm lớp và hạn đóng học phí học kỳ 2 năm 2026 của sinh viên Higher Education là ngày nào?",
+    "expected_answer": "Hạn thêm lớp là 10/7/2026 và hạn đóng học phí là 17/7/2026.",
+    "expected_sources": ["course-registration-notice-rmit.md"]
+  },
+  {
+    "question": "Hạn rút lớp không bị phạt phí và không bị phạt học thuật trong học kỳ 2 năm 2026 là ngày nào?",
+    "expected_answer": "Hạn rút không bị phạt phí là 24/7/2026; hạn rút không bị phạt học thuật là 21/8/2026.",
+    "expected_sources": ["course-registration-notice-rmit.md"]
+  },
+  {
+    "question": "Hạn thêm lớp và đóng học phí học kỳ 3 năm 2026 là ngày nào?",
+    "expected_answer": "Hạn thêm lớp là 6/11/2026 và hạn đóng học phí là 13/11/2026.",
+    "expected_sources": ["course-registration-notice-rmit.md"]
+  },
+  {
+    "question": "Sinh viên TBS Postgraduate rút sau ngày đầu tiên của khóa intensive chịu hậu quả gì?",
+    "expected_answer": "Toàn bộ học phí vẫn phải thanh toán, môn được ghi WDR và không tính vào GPA.",
+    "expected_sources": ["course-registration-notice-rmit.md"]
+  },
+  {
+    "question": "Nếu người nhận học bổng trượt một môn thì ai chịu học phí môn đó?",
+    "expected_answer": "Người nhận học bổng phải chịu học phí của môn bị trượt, trừ trường hợp loại học bổng có ngoại lệ.",
+    "expected_sources": ["scholarship-terms-and-conditions-rmit.md"]
+  },
+  {
+    "question": "Một sinh viên được nhận tối đa bao nhiêu học bổng học phí cùng lúc?",
+    "expected_answer": "Một sinh viên chỉ được nhận tối đa một học bổng học phí tại một thời điểm.",
+    "expected_sources": ["scholarship-terms-and-conditions-rmit.md"]
+  },
+  {
+    "question": "Tiền đặt cọc thuê nhà thường bằng bao nhiêu tháng tiền thuê?",
+    "expected_answer": "Tiền đặt cọc thường bằng 1–2 tháng tiền thuê, tùy bất động sản và thời hạn hợp đồng.",
+    "expected_sources": ["accommodation-services-rmit.md"]
+  },
+  {
+    "question": "Sinh viên nên báo trước cho chủ nhà bao lâu khi chuyển đi?",
+    "expected_answer": "Thông thường cần báo trước 30 ngày, nhưng phải kiểm tra điều khoản trong hợp đồng.",
+    "expected_sources": ["accommodation-services-rmit.md"]
+  },
+  {
+    "question": "RMIT khuyên gì trước khi trả tiền đặt cọc hoặc tiền thuê nhà?",
+    "expected_answer": "Không trả tiền đặt cọc hoặc tiền thuê cho đến khi đã xác minh bất động sản và ký thỏa thuận.",
+    "expected_sources": ["accommodation-services-rmit.md"]
+  },
+  {
+    "question": "Tính năng OCR mới của Val hỗ trợ sinh viên như thế nào?",
+    "expected_answer": "Val dùng OCR để chuyển văn bản trong PDF scan hoặc tài liệu chỉ có hình ảnh thành văn bản có thể tìm kiếm.",
+    "expected_sources": ["student-support-rmit.md"]
+  },
+  {
+    "question": "Sáng kiến OER của thư viện RMIT Việt Nam bắt đầu từ năm nào?",
+    "expected_answer": "Thư viện RMIT Việt Nam triển khai sáng kiến OER và các buổi đào tạo từ năm 2016.",
+    "expected_sources": ["library-services-rmit.md"]
   }
 ]

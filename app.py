@@ -58,7 +58,7 @@ with st.sidebar:
 
     st.divider()
     st.caption("**Kiến trúc hệ thống:**")
-    st.caption("Hybrid Retrieval (Semantic + BM25) → RRF Rerank → PageIndex Fallback → LLM Generation có Citation")
+    st.caption("Semantic + BM25 → RRF Fusion → Vietnamese Reranker → PageIndex Fallback → LLM có Citation")
 
 # =============================================================================
 # SESSION STATE
@@ -85,7 +85,7 @@ for msg in st.session_state.messages:
                 for i, src in enumerate(msg["sources"], 1):
                     meta = src.get("metadata", {})
                     source_name = meta.get("source", "Unknown")
-                    doc_type = meta.get("type", "unknown")
+                    doc_type = meta.get("category") or meta.get("type", "unknown")
                     score = src.get("score", 0)
                     st.markdown(f"**[{i}] {source_name}** `{doc_type}` | score: `{score:.4f}`")
                     st.text(src.get("content", "")[:300] + "...")
@@ -111,22 +111,13 @@ if query:
     with st.chat_message("assistant"):
         with st.spinner("Đang tìm kiếm tài liệu và tổng hợp câu trả lời..."):
             try:
-                # TODO (Học viên): Tích hợp hàm sinh câu trả lời từ Task 10
-                # Ví dụ:
-                # from src.task10_generation import generate_with_citation
-                # response = generate_with_citation(query, top_k=top_k)
-                # answer = response["answer"]
-                # sources = response.get("sources", [])
-
-                # Tạm thời mockup để test UI:
                 from src.task10_generation import generate_with_citation
-                response = generate_with_citation(query, top_k=top_k)
+                response = generate_with_citation(
+                    query, top_k=top_k, conversation_history=st.session_state.messages[:-1]
+                )
                 answer = response.get("answer", "Chưa thể trả lời.")
                 sources = response.get("sources", [])
 
-            except NotImplementedError:
-                answer = "⚠️ **Task 10 chưa được implement.** Hãy hoàn thành `src/task10_generation.py` để kết nối pipeline vào UI!"
-                sources = []
             except Exception as e:
                 answer = f"❌ **Lỗi khi chạy RAG Pipeline:** {e}"
                 sources = []
@@ -138,7 +129,7 @@ if query:
                     for i, src in enumerate(sources, 1):
                         meta = src.get("metadata", {})
                         source_name = meta.get("source", "Unknown")
-                        doc_type = meta.get("type", "unknown")
+                        doc_type = meta.get("category") or meta.get("type", "unknown")
                         score = src.get("score", 0)
                         st.markdown(f"**[{i}] {source_name}** `{doc_type}` | score: `{score:.4f}`")
                         st.text(src.get("content", "")[:300] + "...")

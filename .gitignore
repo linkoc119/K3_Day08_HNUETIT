@@ -4,6 +4,7 @@ __pycache__/
 *.pyo
 .venv/
 venv/
+.venv311/
 *.egg-info/
 
 # Env (keys)
@@ -25,3 +26,6 @@ pageindex_pdfs/
 # OS
 .DS_Store
 Thumbs.db
+chroma_db/
+data/pageindex_documents.json
+data/standardized/_chunks_report.csv
